@@ -10,3 +10,16 @@ class Solution:
             for idx2 in range(len(nums)):
                 if nums[idx2] == indice2 and idx1 != idx2:
                     return (idx1, idx2)
+
+
+
+# Solution 2: store {value: index} in a dict, look up the pair first, then add, O(n)
+
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        dic1 = {}
+        for i in range(len(nums)):
+            if (target - nums[i]) in dic1:
+                return dic1[target - nums[i]], i
+            else:
+                dic1[nums[i]] = i
