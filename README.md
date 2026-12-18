@@ -19,9 +19,11 @@ Study log for ML foundations: Python, math, and PyTorch
 
 | Week | Coding | Math | Checkpoint |
 |---|---|---|---|
-| 1 | Jump to Python ch. 2–…, Programmers Lv.0 × N | EBSi Calculus I lec. 1–…, 3Blue1Brown ch. 1–2 | Lv.1 with lists/dicts/functions: … / Derivative as slope: … |
+| 1 | Jump to Python ch. 2-1 to 4-2, LeetCode Easy × 2 | EBSi Calculus I lec. OT–16 (skipped 10), 3Blue1Brown ch. 1–3 | Easy with lists/dicts/functions: Yes / Derivative as slope: Yes |
 
 ## Structure
 
 - `til/`: daily notes
-- `math/`: math notebooks (limits, derivatives, …)
+- `01-python/`: Jump to Python notebooks, one per chapter
+- `problems/leetcode/`: my LeetCode solutions (problem links only, no problem text)
+- `math/`: math notebooks (limits)
