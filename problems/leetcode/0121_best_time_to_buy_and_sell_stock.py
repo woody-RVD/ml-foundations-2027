@@ -1,5 +1,5 @@
 # 121. Best Time to Buy and Sell Stock (Easy) - https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
-# Solution 1: one pass, keep the lowest price so far and check the profit if sold today, O(?) time, O(?) space
+# Solution 1: one pass, keep the lowest price so far and check the profit if sold today, O(n) time, O(1) space
 
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
