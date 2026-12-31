@@ -20,7 +20,7 @@ Study log for ML foundations: Python, math, and PyTorch
 | Week | Coding | Math | Checkpoint |
 |---|---|---|---|
 | 1 | Jump to Python ch. 2-1 to 4-2, LeetCode Easy × 2 | EBSi Calculus I lec. OT–16 (skipped 10), 3Blue1Brown ch. 1–3 | Easy with lists/dicts/functions: Yes / Derivative as slope: Yes |
-| 2 | Jump to Python ch. 4-3 to 5-5, LeetCode Easy × 5 | EBSi Calculus I lec. 17–25, Math I lec. 15–20 (trig), Calculus lec. 8–10 (exp, log and trig derivatives) | Git from the terminal: Not yet / Sigmoid derivative σ(1−σ): Yes
+| 2 | Jump to Python ch. 4-3 to 5-5, LeetCode Easy × 5 | EBSi Calculus I lec. 17–25, Math I lec. 15–20 (trig), Calculus lec. 8–10 (exp, log and trig derivatives) | Git from the terminal: Yes / Sigmoid derivative σ(1−σ): Yes
 
 ## Structure
 
