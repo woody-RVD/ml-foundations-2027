@@ -11,6 +11,10 @@ class LeetCodeLog:
     def show(self, level):
         return [x for x in self.solved_problems if x.level == level]
     
+    def save(self, file_name):
+        with open(file_name, "w", encoding="utf-8") as f:
+            for problem in self.solved_problems:
+               f.write(f"{problem.no}. {problem.title} ({problem.level})\n")
 
 
 class Problem:
@@ -30,5 +34,4 @@ if __name__ =="__main__":
 
     ez_problems = a.show("Easy")
 
-    for problem in ez_problems:
-        print(f"{problem.no}. {problem.title} ({problem.level})")
+    a.save("leetcode_log.txt")
